@@ -1,0 +1,176 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="welcome-banner">
+        <h2>Welcome, Admin 👋</h2>
+        <p>Student & Teacher Management Dashboard</p>
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px; vertical-align: middle;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            {% now "l, d F Y" %}
+        </p>       
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card card-students">
+            <div class="stat-details">
+                <h3>Total Students</h3>
+                <h1>{{ total_students }}</h1>
+            </div>
+            <div class="stat-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+        </div>
+
+        <div class="stat-card card-teachers">
+            <div class="stat-details">
+                <h3>Total Teachers</h3>
+                <h1>{{ total_teachers }}</h1>
+            </div>
+            <div class="stat-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+            </div>
+        </div>
+
+        <div class="stat-card card-courses">
+            <div class="stat-details">
+                <h3>Total Courses</h3>
+                <h1>{{ total_courses }}</h1>
+            </div>
+            <div class="stat-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10M6 10h10"/></svg>
+            </div>
+        </div>
+    </div>
+
+    <div class="quick-actions-section">
+        <h2>Quick Actions</h2>
+        <a class="action-btn" href="{% url 'addStudents' %}">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="16" y1="11" x2="22" y2="11"/></svg>
+            <span>Add Student</span>
+        </a>
+        <a class="action-btn" href="{% url 'studenthome' %}">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <span>View Students</span>
+        </a>
+        <a class="action-btn" href="{% url 'addteachers' %}">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="16" y1="11" x2="22" y2="11"/></svg>
+            <span>Add Teacher</span>
+        </a>
+        <a class="action-btn" href="{% url 'teacherhome' %}">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+            <span>View Teachers</span>
+        </a>
+        <a class="action-btn" href="{% url 'addCourse' %}">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            <span>Add Course</span>
+        </a>
+    </div>
+
+    <div class="section-container">
+        <h2>Course Overview</h2>
+        <div class="table-wrapper">
+            <table class="dashboard-table">
+                <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Total Students</th>
+                        <th>Total Teachers</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for course in course_overview %}
+                    <tr>
+                        <td><span class="badge badge-course">{{ course.course_name }}</span></td>
+                        <td>{{ course.total_students }}</td>
+                        <td>{{ course.total_teachers }}</td>
+                    </tr>
+                    {% empty %}
+                    <tr class="empty-row">
+                        <td colspan="3">No Courses Available</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section-container">
+        <h2>Recently Added Students</h2>
+        <div class="table-wrapper">
+            <table class="dashboard-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Roll No</th>
+                        <th>Course</th>
+                        <th>Admission Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for student in new_students %}
+                    <tr>
+                        <td><strong>{{ student.name }}</strong></td>
+                        <td><span class="badge badge-roll">{{ student.rollno }}</span></td>
+                        <td><span class="badge badge-course">{{ student.course.course_name }}</span></td>
+                        <td><span class="badge badge-date">{{ student.admission_date }}</span></td>
+                    </tr>
+                    {% empty %}
+                    <tr class="empty-row">
+                        <td colspan="4">No Students Found</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section-container">
+        <h2>Recently Joined Teachers</h2>
+        <div class="table-wrapper">
+            <table class="dashboard-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Course</th>
+                        <th>Experience</th>
+                        <th>Joining Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for teacher in recent_teachers %}
+                    <tr>
+                        <td><strong>{{ teacher.teacher_name }}</strong></td>
+                        <td><span class="badge badge-course">{{ teacher.teacher_course.course_name }}</span></td>
+                        <td>{{ teacher.teacher_experience }} Years</td>
+                        <td><span class="badge badge-date">{{ teacher.teacher_joining_date }}</span></td>
+                    </tr>
+                    {% empty %}
+                    <tr class="empty-row">
+                        <td colspan="4">No Teachers Found</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section-container">
+        <h2>Available Courses</h2>
+        <ul class="courses-list">
+            {% for course in courses %}
+                <li>
+                    <span>{{ course.course_name }}</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-secondary);"><polyline points="9 18 15 12 9 6"/></svg>
+                </li>
+            {% empty %}
+                <li>No Courses Available</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+</div>
+
+{% endblock %}

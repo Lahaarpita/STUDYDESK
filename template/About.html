@@ -1,0 +1,127 @@
+{% extends 'main.html' %}
+{% load static %}
+
+
+{% block content %}
+
+
+<div class="about-container">
+    <section class="about-hero">
+        <div class="hero-content">
+            <span class="hero-badge">About the Platform</span>
+            <h1>STUDYDESK Management System</h1>
+            <p class="hero-lead">
+               STUDYDESK Management System is an intelligent digital platform crafted to simplify and modernize academic administration. Designed for educational institutions of every scale, it brings students, teachers, courses, and administrative operations together within one secure, efficient, and beautifully designed workspace—enabling institutions to focus on excellence rather than paperwork.
+            </p>
+        </div>
+
+
+        <div class="hero-glow"></div>
+
+    </section>
+
+    <section class="about-metrics">
+        <div class="metric-card">
+            <h3>Designed for</h3>
+            <h2>Operational Excellence</h2>
+           <p>Engineered with modern technologies and optimized architecture, STUDYDESK delivers reliable performance, secure data management, and a smooth user experience across every administrative workflow.</p>        
+        </div>
+
+
+        <div class="metric-card">
+            <h3>Built for</h3>
+            <h2>Scalable Foundation</h2>
+            <p>Built with scalability in mind, the platform is designed to evolve alongside educational institutions, making it easy to introduce new modules, users, and advanced capabilities as organizational needs continue to grow.</p>        
+        </div>
+
+
+        <div class="metric-card">
+            <h3>Focused on</h3>
+            <h2>Intuitive Experience</h2>
+            <p>Every interface is thoughtfully designed to provide clarity, speed, and simplicity, allowing administrators and educators to complete daily tasks with confidence and minimal effort.</p>        
+        </div>
+
+
+    </section>
+
+    <section class="about-features section-container">
+        <h2>Core Capabilities</h2>
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="feature-icon">🎓</div>
+                <div class="feature-text">
+                    <h4>Student Management</h4>
+                    <p>Manage complete student profiles through a centralized system that simplifies registration, record maintenance, profile updates, and academic organization while ensuring every piece of information remains accurate and easily accessible.</p>               
+                </div>
+            </div>
+
+
+            
+            <div class="feature-item">
+                <div class="feature-icon">👩‍🏫</div>
+                <div class="feature-text">
+                    <h4>Faculty Management</h4>
+                    <p>Organize faculty information, allocate instructors to academic programs, maintain professional records, and streamline coordination through an efficient management interface.</p>                
+                </div>
+            </div>
+
+
+
+            
+            <div class="feature-item">
+                <div class="feature-icon">📚</div>
+                <div class="feature-text">
+                    <h4>Academic Programs</h4>
+                    <p>Create and organize academic programs with structured course management, enabling seamless coordination between departments, teachers, and students within a unified educational framework.</p>               
+                </div>
+            </div>
+
+
+            
+            <div class="feature-item">
+                <div class="feature-icon">📊</div>
+                <div class="feature-text">
+                    <h4>Dashboard Analytics</h4>
+                    <p>Access meaningful insights through an organized administrative dashboard that provides real-time statistics, operational summaries, and valuable information to support smarter institutional decisions.</p>                
+                </div>
+            </div>
+        </div>
+    </section>
+           
+           
+
+<section class="cta-section">
+    <div class="mission-box">
+        <span class="hero-badge">Join the Future</span>
+        <h2>Empower Your Institution with STUDYDESK</h2>
+    <p>
+        Every great institution deserves an intelligent management system. Discover how STUDYDESK simplifies administration, enhances collaboration, and creates a seamless digital experience for students, educators, and administrators. Take the first step toward a smarter and more efficient future today.
+    </p>
+    <a href="{% url 'login' %}" class="cta-btn">
+            Explore the Platform
+        </a>
+    </div>
+</section>
+
+
+<section class="developer section-container">
+   <h2>Developed With Passion</h2>
+   <p>
+    STUDYDESK is developed with a vision to simplify educational administration through modern web technologies. Every feature is carefully designed to provide performance, scalability, security, and an exceptional user experience, making the platform suitable for today's institutions and adaptable for tomorrow's challenges.
+   </p>
+</section>
+
+
+
+    <section class="about-mission">
+        <div class="mission-box">
+            <h2>Our Mission</h2>
+            <p>
+            At <strong>STUDYDESK</strong>, we believe that effective educational management begins with intelligent technology. Our mission is to provide institutions with a secure, scalable, and future-ready platform that simplifies academic administration while enhancing productivity across every department. By integrating student management, faculty administration, course organization, and administrative oversight into one centralized system, we help institutions improve operational efficiency, reduce manual processes, and make informed decisions through organized data. We continuously invest in innovation and user experience to ensure that our platform evolves alongside the changing needs of modern education, empowering institutions to deliver excellence with confidence and efficiency.
+            </p>            
+        </div>
+    </section>
+</div>
+
+
+{% endblock %}

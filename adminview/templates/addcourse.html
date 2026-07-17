@@ -1,0 +1,16 @@
+{% extends 'main.html' %}
+
+
+{% block content %}
+    <div class="form-card-container">
+        <h1>ADD COURSE</h1>
+
+        <form class="styled-form" action="" method="post">
+            {% csrf_token %}
+            <label for="">Enter the course name :-</label>
+            <input class="form-field" type="text" name="course_name">
+
+            <button class="submit-btn" type="submit">ADD COURSE</button>
+        </form>
+    </div>
+{% endblock %}

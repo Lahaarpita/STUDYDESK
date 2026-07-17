@@ -1,0 +1,50 @@
+{% extends 'main.html' %}
+
+
+{% block content %}
+    
+    <div class="form-card-container">
+        <h1>ADD STUDENTS</h1>
+
+        <form class="styled-form" action="" method="post">
+            {% csrf_token %}
+            <label for="">Enter the name:- </label>
+            <input class="form-field" type="text" name="name">
+
+            <label for="">Enter the rollno :- </label>
+            <input class="form-field" type="text" name="rollno">
+
+            <label for="">Enter your course</label>
+            <select class="form-field" name="course" id="course">
+                {% for i in courses %}
+                    <option value="{{i.id}}">{{i.course_name}}</option>
+                {% endfor %}
+                <option value="new">+ Create new course</option>
+            </select>
+
+            <label for="">Enter the email :-</label>
+            <input class="form-field" type="email" name="email">
+
+            <label for="">Enter the number :-</label>
+            <input class="form-field" type="number" name="phone">
+
+            <label for="">Enter your admission_date</label>
+            <input class="form-field" type="date" name="admission_date">
+
+            <button class="submit-btn" type="submit">ADD STUDENT</button>
+        </form>
+    </div>
+
+
+
+    <script>
+        const course = document.getElementById("course");
+
+        course.addEventListener("change", function () {
+            if (this.value === "new") {
+                window.location.href = "{% url 'addCourse' %}";
+            }
+        });
+    </script>
+
+{% endblock %}
