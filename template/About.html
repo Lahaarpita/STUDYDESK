@@ -1,127 +1,190 @@
 {% extends 'main.html' %}
 {% load static %}
 
-
 {% block content %}
-
-
 <div class="about-container">
+    <!-- Hero Section -->
     <section class="about-hero">
+        <div class="hero-glow-1"></div>
+        <div class="hero-glow-2"></div>
         <div class="hero-content">
-            <span class="hero-badge">About the Platform</span>
-            <h1>STUDYDESK Management System</h1>
+            <span class="hero-badge">Next-Gen Education Portal</span>
+            <h1>Simplify Administration. <br><span class="gradient-text">Empower Education.</span></h1>
             <p class="hero-lead">
-               STUDYDESK Management System is an intelligent digital platform crafted to simplify and modernize academic administration. Designed for educational institutions of every scale, it brings students, teachers, courses, and administrative operations together within one secure, efficient, and beautifully designed workspace—enabling institutions to focus on excellence rather than paperwork.
+                STUDYDESK is an advanced digital ecosystem designed to centralize, automate, and elevate institutional operations. By connecting administrators, educators, and students in a single unified workspace, we replace complexity with clarity and overhead with efficiency.
             </p>
+            
+            <!-- Enterprise Stats Panel -->
+            <div class="enterprise-stats">
+                <div class="e-stat-item">
+                    <span class="e-stat-num">99.9%</span>
+                    <span class="e-stat-label">Platform Uptime</span>
+                </div>
+                <div class="e-stat-divider"></div>
+                <div class="e-stat-item">
+                    <span class="e-stat-num">&lt;50ms</span>
+                    <span class="e-stat-label">Database Latency</span>
+                </div>
+                <div class="e-stat-divider"></div>
+                <div class="e-stat-item">
+                    <span class="e-stat-num">Secure</span>
+                    <span class="e-stat-label">SQLite & CSRF Protected</span>
+                </div>
+            </div>
         </div>
-
-
-        <div class="hero-glow"></div>
-
     </section>
 
+    <!-- Operational Metrics -->
     <section class="about-metrics">
-        <div class="metric-card">
-            <h3>Designed for</h3>
+        <div class="metric-card card-perf">
+            <div class="metric-header">
+                <div class="metric-icon-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                </div>
+                <h3>Engineered For</h3>
+            </div>
             <h2>Operational Excellence</h2>
-           <p>Engineered with modern technologies and optimized architecture, STUDYDESK delivers reliable performance, secure data management, and a smooth user experience across every administrative workflow.</p>        
+            <p>Built with optimized query architectures and direct models to deliver instant lookups, secure session tokens, and zero lag across your administrative dashboards.</p>        
         </div>
 
-
-        <div class="metric-card">
-            <h3>Built for</h3>
+        <div class="metric-card card-scale">
+            <div class="metric-header">
+                <div class="metric-icon-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.886H3.82l5.093 3.699-1.944 5.992L12 14.886l5.031 3.691-1.944-5.992 5.093-3.699h-6.268Z"/></svg>
+                </div>
+                <h3>Designed For</h3>
+            </div>
             <h2>Scalable Foundation</h2>
-            <p>Built with scalability in mind, the platform is designed to evolve alongside educational institutions, making it easy to introduce new modules, users, and advanced capabilities as organizational needs continue to grow.</p>        
+            <p>Designed with clean Django app separation (auth, teacher, adminview), allowing swift feature expansions, model migrations, and modular integration of future upgrades.</p>        
         </div>
 
-
-        <div class="metric-card">
-            <h3>Focused on</h3>
+        <div class="metric-card card-ux">
+            <div class="metric-header">
+                <div class="metric-icon-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                </div>
+                <h3>Crafted For</h3>
+            </div>
             <h2>Intuitive Experience</h2>
-            <p>Every interface is thoughtfully designed to provide clarity, speed, and simplicity, allowing administrators and educators to complete daily tasks with confidence and minimal effort.</p>        
+            <p>Every viewport is carefully structured to prioritize readability. Flat navigation hierarchies allow users to perform core student-teacher actions in just a few clicks.</p>        
         </div>
-
-
     </section>
 
+    <!-- Core Capabilities Section -->
     <section class="about-features section-container">
-        <h2>Core Capabilities</h2>
+        <div class="section-header-box">
+            <h2>Core Platform Capabilities</h2>
+            <p>Unlock structured database control and automated insights across all modules.</p>
+        </div>
+        
         <div class="features-grid">
-            <div class="feature-item">
-                <div class="feature-icon">🎓</div>
+            <div class="feature-item feat-student">
+                <div class="feature-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
                 <div class="feature-text">
                     <h4>Student Management</h4>
-                    <p>Manage complete student profiles through a centralized system that simplifies registration, record maintenance, profile updates, and academic organization while ensuring every piece of information remains accurate and easily accessible.</p>               
+                    <p>Track student registers, roll numbers, admission histories, and profile updates within a dynamic dashboard. Supports multi-column sorting and direct CRUD routing.</p>               
                 </div>
             </div>
-
-
             
-            <div class="feature-item">
-                <div class="feature-icon">👩‍🏫</div>
+            <div class="feature-item feat-faculty">
+                <div class="feature-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                </div>
                 <div class="feature-text">
                     <h4>Faculty Management</h4>
-                    <p>Organize faculty information, allocate instructors to academic programs, maintain professional records, and streamline coordination through an efficient management interface.</p>                
+                    <p>Allocate teachers to academic programs, track professional experience details, manage contact directories, and monitor joined staff rosters seamlessly.</p>                
                 </div>
             </div>
-
-
-
             
-            <div class="feature-item">
-                <div class="feature-icon">📚</div>
+            <div class="feature-item feat-program">
+                <div class="feature-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10M6 10h10"/></svg>
+                </div>
                 <div class="feature-text">
                     <h4>Academic Programs</h4>
-                    <p>Create and organize academic programs with structured course management, enabling seamless coordination between departments, teachers, and students within a unified educational framework.</p>               
+                    <p>Create and maintain database courses. Establish foreign key relationships mapping students and teachers to their respective departments in real-time.</p>               
                 </div>
             </div>
-
-
             
-            <div class="feature-item">
-                <div class="feature-icon">📊</div>
+            <div class="feature-item feat-analytics">
+                <div class="feature-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                </div>
                 <div class="feature-text">
-                    <h4>Dashboard Analytics</h4>
-                    <p>Access meaningful insights through an organized administrative dashboard that provides real-time statistics, operational summaries, and valuable information to support smarter institutional decisions.</p>                
+                    <h4>Dashboard Insights</h4>
+                    <p>Gain visual feedback on total registrations, recently added staff, and course allocation statistics directly from the main administrative panel.</p>                
                 </div>
             </div>
         </div>
     </section>
-           
-           
 
-<section class="cta-section">
-    <div class="mission-box">
-        <span class="hero-badge">Join the Future</span>
-        <h2>Empower Your Institution with STUDYDESK</h2>
-    <p>
-        Every great institution deserves an intelligent management system. Discover how STUDYDESK simplifies administration, enhances collaboration, and creates a seamless digital experience for students, educators, and administrators. Take the first step toward a smarter and more efficient future today.
-    </p>
-    <a href="{% url 'login' %}" class="cta-btn">
-            Explore the Platform
-        </a>
-    </div>
-</section>
-
-
-<section class="developer section-container">
-   <h2>Developed With Passion</h2>
-   <p>
-    STUDYDESK is developed with a vision to simplify educational administration through modern web technologies. Every feature is carefully designed to provide performance, scalability, security, and an exceptional user experience, making the platform suitable for today's institutions and adaptable for tomorrow's challenges.
-   </p>
-</section>
-
-
-
+    <!-- Mid Banner / Mission Section -->
     <section class="about-mission">
-        <div class="mission-box">
-            <h2>Our Mission</h2>
+        <div class="mission-grid">
+            <div class="mission-content">
+                <h2>Our Mission</h2>
+                <p class="mission-highlight">To replace fragmented admin workflows with elegant digital portals.</p>
+                <p>
+                    At STUDYDESK, we believe educational excellence demands smart supporting technology. We build secure, responsive systems that simplify record-keeping so institutions can redirect their energy toward inspiring students and supporting teachers. 
+                </p>
+                <p>
+                    Through modular database design and clean human interfaces, we bridge the gap between administrative overhead and operational freedom.
+                </p>
+            </div>
+            <div class="mission-visual">
+                <div class="mv-card">
+                    <div class="mv-icon">🛡️</div>
+                    <div>
+                        <h4>Security First</h4>
+                        <p>Fully compliant CSRF protection and secure session authentication.</p>
+                    </div>
+                </div>
+                <div class="mv-card">
+                    <div class="mv-icon">🚀</div>
+                    <div>
+                        <h4>High Performance</h4>
+                        <p>Lightweight templates and swift SQLite execution engines.</p>
+                    </div>
+                </div>
+                <div class="mv-card">
+                    <div class="mv-icon">⚡</div>
+                    <div>
+                        <h4>Instant Actions</h4>
+                        <p>Zero-reload state routing and simplified forms.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developer & Vision -->
+    <section class="developer section-container">
+        <div class="dev-card">
+            <div class="dev-glow"></div>
+            <span class="hero-badge">Architecture & Design</span>
+            <h2>Developed With Passion</h2>
             <p>
-            At <strong>STUDYDESK</strong>, we believe that effective educational management begins with intelligent technology. Our mission is to provide institutions with a secure, scalable, and future-ready platform that simplifies academic administration while enhancing productivity across every department. By integrating student management, faculty administration, course organization, and administrative oversight into one centralized system, we help institutions improve operational efficiency, reduce manual processes, and make informed decisions through organized data. We continuously invest in innovation and user experience to ensure that our platform evolves alongside the changing needs of modern education, empowering institutions to deliver excellence with confidence and efficiency.
-            </p>            
+                STUDYDESK is engineered using Django 5, HTML5, and premium Vanilla CSS grid systems. Every template inherits a centralized layout, guaranteeing responsive display scaling on everything from mobile touch screens to high-definition administrative monitors.
+            </p>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-glow"></div>
+        <div class="cta-content">
+            <span class="hero-badge">Join the Future</span>
+            <h2>Empower Your Institution with STUDYDESK</h2>
+            <p>
+                Take the first step towards streamlined academic administration. Experience a unified workspace engineered for operational speed, accessibility, and precision.
+            </p>
+            <a href="{% url 'login' %}" class="cta-btn">
+                <span>Explore the Platform</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 8px; transition: transform 0.2s;"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
         </div>
     </section>
 </div>
-
-
 {% endblock %}

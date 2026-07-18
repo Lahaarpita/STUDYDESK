@@ -133,3 +133,6 @@ STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 STATICFILES_DIRS=[BASE_DIR/'static']
+
+import mimetypes
+mimetypes.add_type("text/css", ".css", True)
